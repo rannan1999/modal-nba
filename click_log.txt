@@ -1,1 +1,1 @@
-最后一次部署: 2026-12-01 22:19:11 UTC | 区域: ap-south | URL: https://nanran1999--nba-web_server.modal.run
+最后一次部署: 2026-12-03 03:30:13 UTC | 区域: ap-south | URL: https://nanran1999--nba-web_server.modal.run
